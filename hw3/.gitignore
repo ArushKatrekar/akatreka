@@ -1,0 +1,16 @@
+# Compiled files
+*.o
+
+# Executables
+hw3-func*
+
+# Mac OS files
+__MACOSX/
+.DS_Store
+
+# Output files
+outputs/
+
+# Editor files
+*~
+*.swp
